@@ -1,0 +1,15 @@
+# 密钥与运行数据，绝不提交
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 工具缓存
+.pytest_cache/
+.ruff_cache/
